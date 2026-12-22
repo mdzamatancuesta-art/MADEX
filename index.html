@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>MADEX Producciones Escenográficas</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Diseño, fabricación y montaje de stands, escenografía, escaparates y carpintería a medida. Taller propio en Arganda del Rey, Madrid.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MADEX Producciones Escenográficas">
+<meta property="og:description" content="Stands, escenografía y carpintería a medida, con taller propio en Madrid.">
+<meta property="og:url" content="https://mdzamatancuesta-art.github.io/MADEX/">
+<meta property="og:image" content="https://mdzamatancuesta-art.github.io/MADEX/assets/compartir.jpg">
+<link rel="icon" href="assets/icono.png">
+<style>
+@font-face{font-family:Archivo;font-weight:900;font-display:swap;src:url(assets/archivo-latin-900-normal.woff2)}
+@font-face{font-family:Roboto;font-weight:300;font-display:swap;src:url(assets/roboto-latin-300-normal.woff2)}
+@font-face{font-family:Roboto;font-weight:500;font-display:swap;src:url(assets/roboto-latin-500-normal.woff2)}
+:root{color-scheme:dark;--k:#0f0f0d;--k2:#1a1915;--o:#e8501d;--p:#f2c4b6}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--k);color:#fff;font:300 17px/1.55 Roboto,Arial,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1,h2,h3{font-family:Archivo,Arial Black,sans-serif;font-weight:900;line-height:1.04;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,64px)}
+h2{font-size:clamp(28px,3.4vw,46px)}
+h3{font-size:21px}
+.w{padding-inline:max(20px,calc((100vw - 1240px)/2))}
+.en{color:var(--p)}
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:min(100svh,820px)}
+.hero>div{display:flex;flex-direction:column;gap:32px;justify-content:space-between;padding-block:32px 48px;padding-left:max(20px,calc((100vw - 1240px)/2));padding-right:clamp(20px,4vw,64px)}
+.hero>div>img{width:220px;height:auto}
+.hero p{margin-top:20px;max-width:34em}
+.hero>img{position:absolute;left:50%;width:50%;top:0;height:min(100svh,820px);min-height:100%}
+.hero{position:relative}
+.b{display:flex;flex-wrap:wrap;gap:12px}
+.b a{display:inline-flex;align-items:center;min-height:48px;padding:10px 22px;font-weight:500;text-decoration:none;border:2px solid var(--o);background:var(--o);color:#0f0f0d}
+.b a+a{background:none;color:#fff;border-color:#fff}
+.b a:hover{background:#fff;color:#0f0f0d;border-color:#fff}
+.que{background:var(--o);color:#0f0f0d;padding-block:clamp(40px,6vw,80px)}
+.que ul{list-style:none;padding:0;margin-top:32px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.que li{border-top:3px solid #0f0f0d;padding-top:14px;font-weight:500}
+.que li p{margin-top:8px}
+.pro{padding-block:clamp(48px,7vw,96px)}
+.g{margin-top:32px;display:grid;grid-template-columns:repeat(3,1fr);gap:32px 20px}
+figure img{aspect-ratio:4/5;height:auto}
+figcaption{padding-top:12px}
+.sala{position:relative}
+.sala img{height:clamp(300px,48vw,640px)}
+.sala figcaption{padding-block:16px;background:var(--k2)}
+.con{background:var(--k2);padding-block:clamp(48px,7vw,96px);display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.con address{font-style:normal;font-size:20px;margin:18px 0 24px}
+dl div{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 20px;border-top:1px solid #ffffff55;padding:16px 0}
+dl{margin-top:20px}
+dd{margin:0;font:900 24px/1.2 Archivo,Arial Black,sans-serif}
+footer{padding-block:28px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}
+@media(max-width:900px){.que ul{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+.hero,.con{grid-template-columns:1fr}.hero{min-height:0}
+.hero>img{position:static;width:100%;height:auto;min-height:0;aspect-ratio:1;object-position:50% 40%}
+.hero>div{padding:24px 20px 36px}.hero>div>img{width:180px}
+.g{grid-template-columns:1fr 1fr;gap:24px 12px}h3{font-size:18px}figcaption{font-size:15px}
+}
+@media(max-width:420px){.que ul{grid-template-columns:1fr;gap:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div>
+    <img src="assets/logo.png" alt="MADEX Producciones Escenográficas" width="720" height="156">
+    <div>
+      <h1>El arte de materializar lo extraordinario.</h1>
+      <p>Diseñamos, fabricamos y montamos stands, escenografía y espacios a medida, con taller propio en Madrid.</p>
+      <p class="en" lang="en">We design, build and install exhibition stands, sets and bespoke spaces from our own workshop in Madrid.</p>
+    </div>
+    <div class="b"><a href="#proyectos">Ver proyectos</a><a href="#contacto">Contacto</a></div>
+  </div>
+  <img src="assets/doorcats.jpg" alt="Stand verde de Grupo Doorcats construido por MADEX" width="1080" height="1350">
+</header>
+<main>
+<section class="que w">
+  <h2>Del diseño al montaje, en un solo equipo</h2>
+  <ul>
+    <li><h3>Stands</h3><p>Para ferias en España y en el extranjero.</p></li>
+    <li><h3>Escenografía</h3><p>Decorados y platós para rodajes.</p></li>
+    <li><h3>Escaparates</h3><p>Montajes para tiendas y restaurantes.</p></li>
+    <li><h3>Carpintería a medida</h3><p>Mobiliario y espacios interiores.</p></li>
+  </ul>
+</section>
+<section class="pro w" id="proyectos">
+  <h2>Proyectos</h2>
+  <div class="g">
+    <figure><img loading="lazy" src="assets/vdl.jpg" alt="Stand de VDL en FIAA" width="1080" height="1350"><figcaption><h3>VDL</h3>Stand, FIAA, España</figcaption></figure>
+    <figure><img loading="lazy" src="assets/selected-tobacco.jpg" alt="Stand de Selected Tobacco en Las Vegas" width="1080" height="1350"><figcaption><h3>Selected Tobacco</h3>Stand, PCA, Las Vegas</figcaption></figure>
+    <figure><img loading="lazy" src="assets/le-pain-quotidien.jpg" alt="Escaparate de Le Pain Quotidien con flores y trigo" width="1080" height="1350"><figcaption><h3>Le Pain Quotidien</h3>Escaparate, calle Serrano, Madrid</figcaption></figure>
+    <figure><img loading="lazy" src="assets/casa-carrillo.jpg" alt="Stand negro de Casa Carrillo en Dortmund" width="1080" height="1350"><figcaption><h3>Casa Carrillo</h3>Stand, Dortmund, Alemania</figcaption></figure>
+    <figure><img loading="lazy" src="assets/brasil.jpg" alt="Pabellón de Brasil en una feria" width="1080" height="1350"><figcaption><h3>Brasil</h3>Pabellón país</figcaption></figure>
+    <figure><img loading="lazy" src="assets/escenografia.jpg" alt="Monitor de rodaje con un decorado de dunas" width="1080" height="1350"><figcaption><h3>Escenografía</h3>Rodajes y platós a medida</figcaption></figure>
+  </div>
+</section>
+<figure class="sala"><img loading="lazy" src="assets/showroom.jpg" alt="Sala de reuniones y vitrinas iluminadas del show room de Selected Tobacco" width="1920" height="1080"><figcaption class="w"><h3>Show Room Selected Tobacco</h3>Interiorismo y carpintería a medida, oficinas centrales, Madrid</figcaption></figure>
+<section class="con w" id="contacto">
+  <div>
+    <h2>Ven al taller</h2>
+    <address>C. Pico del Mulhacén, 22<br>Arganda del Rey, Madrid</address>
+    <div class="b"><a href="https://share.google/tJaO8oclF8jdqQMcT">Cómo llegar</a></div>
+  </div>
+  <div>
+    <h3>Horario</h3>
+    <dl><div><dt>Invierno</dt><dd>8:00 – 17:30</dd></div><div><dt>Verano</dt><dd>7:00 – 15:30</dd></div></dl>
+  </div>
+</section>
+</main>
+<footer class="w"><span>MADEX Producciones Escenográficas</span><span>Estamos preparando nuestra nueva web.</span></footer>
+</body>
+</html>
